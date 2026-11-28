@@ -1,4 +1,6 @@
 # pimp
+## IMPORTANT
+> Production application down - secrets leaked due to deployment service got hijacked. All services will be restored in short time (hopefully)
 
 **A governed commerce control plane for AI-ready merchants.**
 
